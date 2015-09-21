@@ -15,6 +15,14 @@ You will have to adjust the three paths/URLs from the second line of the above s
 
 the ```base``` path is the root path of your modules and will default to ```/```which corresponds to your webserver's document root.
 
+If you do need to support IE8 you will have to include an additional script in the head of your document or anywhere else pointing towards the file ```legacy.js``` which is also included in the Qoopido.demand distribution:
+
+```javascript
+<!--[if lte IE 8]>
+	<script src="/src/legacy.js"></script>
+<![endif]-->
+````
+
 As a result, after Qoopido.demand is initialized it will load the main module from ```/demo/app/main.js```. If you wonder why I did not set base to be ```/demo/app``` there is a simlpe explanation:
 
 If I leave base to be ```/demo``` and set the main module's path to ```/app/main``` this will lead to my modules having something like a global module namespace of ```/app``` which I personally find useful and desirable. So all my modules will reside in an ```/app``` folder and will be registered under an ```/app```namespace within Qoopido.demand.
