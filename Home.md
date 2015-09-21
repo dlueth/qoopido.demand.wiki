@@ -9,6 +9,11 @@
 
    	Adds the possibility to check effectiveness
 
+
+3. **add a handler for loading JSON**
+
+   	Should be really useful when per module caching is implemented
+
 # Archived
 - ~~add ability to load bundles~~: support was added in 1.1.1
 - ~~add events like "load" and (cache) "hit" & "miss"~~: will most likely be incorporated into demand.list method
