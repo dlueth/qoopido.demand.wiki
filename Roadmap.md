@@ -1,4 +1,4 @@
-#Roadmap
+## Features planned
 
 1. **add per-module configuration for ```cache``` in general + ```version```and ```lifetime```**
 
@@ -14,6 +14,7 @@
 
    	Should be really useful when per module caching is implemented
 
-# Archived
+
+## Features implemented
 - ~~add ability to load bundles~~: support was added in 1.1.1
 - ~~add events like "load" and (cache) "hit" & "miss"~~: will most likely be incorporated into demand.list method
