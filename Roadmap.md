@@ -1,11 +1,19 @@
 ## Features planned
 
-1. **add a handler for loading JSON**
+- **investigate pros/cons to be able to hook into dependency resolution**
 
-   	Should be really useful when per module caching is implemented
+   	This would, e.g., enable something like "auto-bundling" (combining several dependencies into a single request) without having to change anything in your code
 
 
 ## Features implemented
+- ~~implement content-type checking for handler~~
+
+   	=> implemented in 1.1.3
+
+- ~~add handler for loading JSON~~
+
+   	=> handler was added in 1.1.3
+
 - ~~add per-module configuration for ```cache``` in general + ```version```and ```lifetime```~~
 
    	=> support was added in 1.1.2
