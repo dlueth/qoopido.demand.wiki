@@ -1,12 +1,15 @@
 ## Features planned
 
-- **implement dependency definition and resolution for non-modules**
 - **investigate pros/cons to be able to hook into dependency resolution**
 
    	This would, e.g., enable something like "auto-bundling" (combining several dependencies into a single request) without having to change anything in your code
 
 
 ## Features implemented
+- ~~implement dependency definition and resolution for non-modules~~~
+
+   	=> implemented in 2.0.0
+
 - ~~implement content-type checking for handler~~
 
    	=> implemented in 1.1.3
