@@ -6,10 +6,10 @@ At first integrate the implementation code into your main HTML file like in the 
 
 ```javascript
 !function(a,b,c){!function(d,e,f,g,h){g=e.getElementsByTagName(f)[0],h=e.createElement(f),d.demand={url:a,main:b,settings:c},h.async=1,h.src=a,g.parentNode.insertBefore(h,g)}(window,document,"script")}
-("/src/demand.js","app/main",{base:"/demo",version:"1.0.0"});
+("//cdn.jsdelivr.net/qoopido.demand/2.0.1/demand.js","app/main",{base:"/demo",version:"1.0.0"});
 ```
 
-You will have to adjust the three paths/URLs from the second line of the above snippet accordingly. I personally recommend to load Qoopido.demand via jsdelivr which would mean that ```/src/demand.js```will have to be changed to something like ```//cdn.jsdelivr.net/qoopido.demand/1.1.1/demand.js```.
+You will have to adjust the three paths/URLs from the second line of the above snippet accordingly. I personally recommend to load Qoopido.demand via jsdelivr which would mean that ```/src/demand.js```will have to be changed to something like ```//cdn.jsdelivr.net/qoopido.demand/2.0.1/demand.js```.
 
 ```app/main``` should be changed to the path/URL of your main module which Qoopido.demand will automatically load after itself is successfully initialized. Note that when loading modules you can usually omit the file extension, in this case ```.js```.
 
@@ -19,7 +19,7 @@ If you do need to support IE8 you will have to include an additional script in t
 
 ```javascript
 <!--[if lte IE 8]>
-	<script src="/src/legacy.js"></script>
+	<script src="//cdn.jsdelivr.net/qoopido.demand/2.0.1/legacy.js"></script>
 <![endif]-->
 ````
 
@@ -48,8 +48,7 @@ To continue please create your main module's file ```/demo/app/main.js```, open 
 		return new Main();
 	}
 	
-	provide(definition)
-		.when('demand', 'provide');
+	provide([ 'demand', 'provide' ], definition);
 }(this));
 ```
 
