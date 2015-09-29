@@ -6,6 +6,14 @@
 
 
 ## Features implemented
+- ~~create plugin for lz-string compression of localStorage cache~~
+
+   	=> implemented in 2.0.3
+
+- ~~implement events and enable registration of listeners~~
+
+   	=> implemented in 2.0.3 for cacheHit, cacheMiss, cacheStore, cacheExceed
+
 - ~~implement dependency definition and resolution for non-modules~~~
 
    	=> implemented in 2.0.0
