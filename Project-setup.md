@@ -9,7 +9,7 @@ At first integrate the implementation code into your main HTML file like in the 
 ("//cdn.jsdelivr.net/qoopido.demand/2.0.1/demand.js","app/main",{base:"/demo",version:"1.0.0"});
 ```
 
-You will have to adjust the three paths/URLs from the second line of the above snippet accordingly. I personally recommend to load Qoopido.demand via jsdelivr which would mean that ```/src/demand.js```will have to be changed to something like ```//cdn.jsdelivr.net/qoopido.demand/2.0.1/demand.js```.
+You will have to adjust the three paths/URLs from the second line of the above snippet accordingly. I personally recommend to load Qoopido.demand via jsdelivr which would mean that ```/src/demand.js```will have to be changed to something like ```//cdn.jsdelivr.net/qoopido.demand/2.0.5/demand.js```.
 
 ```app/main``` should be changed to the path/URL of your main module which Qoopido.demand will automatically load after itself is successfully initialized. Note that when loading modules you can usually omit the file extension, in this case ```.js```.
 
@@ -19,7 +19,7 @@ If you do need to support IE8 you will have to include an additional script in t
 
 ```javascript
 <!--[if lte IE 8]>
-	<script src="//cdn.jsdelivr.net/qoopido.demand/2.0.1/legacy.js"></script>
+	<script src="//cdn.jsdelivr.net/qoopido.demand/2.0.5/legacy.js"></script>
 <![endif]-->
 ````
 
@@ -35,7 +35,7 @@ In the previous section you learnt how to basically setup your project. This sec
 To continue please create your main module's file ```/demo/app/main.js```, open it in your favorite editor and copy & paste the following snippet:
 
 ```javascript
-;(function(global) {
+(function(global) {
 	'use strict';
 
 	function definition(demand, provide) {
@@ -54,8 +54,8 @@ To continue please create your main module's file ```/demo/app/main.js```, open 
 
 You will notice that I put all my modules in an IIFE to make sure they have their own scope which is a good idea in general. This will also ensure they do not leak any variables into global scope. I do usually tend to pass in global variables I need within the IIFE as arguments to benefit when minifying my modules. Next is the ```'use strict';``` statement which I would also greatly encourage you to use.
 
-To continue I would like to ask you to look at the last two lines within the IIFE. ```provide``` is the counterpart of Qoopido.demand's ```demand``` method which is used to declare modules and request their dependencies. If you are used to require.js ```provide``` is the equivalent of require.js's ```define``` method with a slightly different syntax.
+To continue I would like to ask you to look at the last two lines within the IIFE. ```provide``` is the counterpart of Qoopido.demand's ```demand``` method which is used to declare modules and request their dependencies. If you are used to require.js: ```provide``` is the equivalent of require.js's ```define``` method with a familiar syntax.
 
-What you see here is that we want to provide an anonymous ```definition``` (the provide call lacks a first string argument that would set its ```path```) that depends on the modules ```demand```and ```provide```. Those two dependencies are reserved keywords within Qoopido.demand for they are not real modules but will resolve to a localized version of the global ```demand``` and ```provide``` methods. ```localized``` in a way that they will have their internal ```root```set to the requesting modules one. What this means is that when I do call them with relative paths from within the definitions scope they will in case of our main module be resolved relative to ```'/app'```.
+What you see here is that we want to provide an anonymous ```definition``` (the provide call lacks a first string argument that would set its ```path```) that depends on the modules ```demand```and ```provide```. Those two dependencies are reserved keywords within Qoopido.demand for they are not real modules but will resolve to a localized version of the global ```demand``` and ```provide``` methods. ```localized``` in a way that they will have their internal ```root path```set to the requesting modules path. What this means is that when I do call them with relative paths from within the definitions scope they will in case of our main module be resolved relative to ```/app```.
 
 **to be continued**
