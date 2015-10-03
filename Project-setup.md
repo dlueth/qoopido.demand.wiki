@@ -57,5 +57,3 @@ You will notice that I put all my modules in an IIFE to make sure they have thei
 To continue I would like to ask you to look at the last two lines within the IIFE. ```provide``` is the counterpart of Qoopido.demand's ```demand``` method which is used to declare modules and request their dependencies. If you are used to require.js: ```provide``` is the equivalent of require.js's ```define``` method with a familiar syntax.
 
 What you see here is that we want to provide an anonymous ```definition``` (the provide call lacks a first string argument that would set its ```path```) that depends on the modules ```demand```and ```provide```. Those two dependencies are reserved keywords within Qoopido.demand for they are not real modules but will resolve to a localized version of the global ```demand``` and ```provide``` methods. ```localized``` in a way that they will have their internal ```root path```set to the requesting modules path. What this means is that when I do call them with relative paths from within the definitions scope they will in case of our main module be resolved relative to ```/app```.
-
-**to be continued**
