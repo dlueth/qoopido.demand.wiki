@@ -1,11 +1,15 @@
 ## Features planned
 
-- **investigate pros/cons to be able to hook into dependency resolution**
 
-   	This would, e.g., enable something like "auto-bundling" (combining several dependencies into a single request) without having to change anything in your code
 
 
 ## Features implemented
+- ~~investigate pros/cons to be able to hook into dependency resolution~~
+
+   	~~This would, e.g., enable something like "auto-bundling" (combining several dependencies into a single request) without having to change anything in your code~~
+
+   	=> implemented in 3.5.0
+
 - ~~create plugin for lz-string compression of localStorage cache~~
 
    	=> implemented in 2.0.3
