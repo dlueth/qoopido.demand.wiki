@@ -1,6 +1,6 @@
 ## Features planned
 
-
+- none at the moment
 
 
 ## Features implemented
