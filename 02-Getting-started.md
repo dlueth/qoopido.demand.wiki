@@ -1,5 +1,3 @@
-# Qoopido.demand basics
-
 ## Loading Qoopido.demand
 Use the following code snippet in a standalone script tag before the closing body tag to asynchronously load Qoopido.demand:
 
