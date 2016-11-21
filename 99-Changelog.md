@@ -1,5 +1,4 @@
-# 3.5.3
-
+## 3.5.3
 ### Verdict
 
 This is mainly a refactoring release. Many things got cleaned up, restructured, rewritten and/or more encapsulated. Especially the changes to Pledges open new possibilities to better structure your module loading which can greatly(!) improve perceived loading time and performance for the end user. These changes are also able to compensate some of the drawbacks of HTTP/2 (concurrently loading any(!) number of resources).
