@@ -7,7 +7,7 @@ While updating and testing my latest projects to the new revision I stumbled acr
 - fix bug in defer (setImmediate polyfill)
 - fix bug in XHR module
 
-### Changes in detail
+-
 
 ## Release 3.5.6
 ### Verdict
@@ -19,6 +19,8 @@ I wanted to switch from NPM to yarn and had done some minor refactorings already
 - removed some unneeded if-conditions
 - refactored XHR/XDR related code into a publicly available (but very basic) module
 
+-
+
 ## Release 3.5.5
 ### Verdict
 
@@ -28,11 +30,14 @@ I have been thinking about integrating Qoopido.demand into a code quality servic
 - reintroduced .eslintrc
 - refactored some code to reduce duplication
 
+-
+
 ## Release 3.5.4
 ### Verdict
 
 Just a minor release adding the genie auto-bundler's hashing algo as publicly available module
 
+-
 
 ## Release 3.5.3
 ### Verdict
