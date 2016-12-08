@@ -6,6 +6,7 @@ work on 4.0.0 is progressing quite well and will most likely contain:
 - increase efficiency by greatly reducing internal overhead
 - reduce memory consumption due to reduced Pledge (aka Promise) usage
 - less performance impact due to internally deferring certain executions (aka setAsap)
+- >30% faster for both cached and uncached resources
 - support for fallback-URLs
 
 ## Features implemented
