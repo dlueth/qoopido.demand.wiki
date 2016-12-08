@@ -1,7 +1,12 @@
 ## Features planned
 
-- none at the moment
-
+work on 4.0.0 is progressing quite well and will most likely contain:
+- complete rewrite
+- break down codebase into much smaller and more manageable chunks via **gulp-include**
+- increase efficiency by greatly reducing internal overhead
+- reduce memory consumption due to reduced Pledge (aka Promise) usage
+- less performance impact due to internally deferring certain executions (aka setAsap)
+- support for fallback-URLs
 
 ## Features implemented
 - ~~investigate pros/cons to be able to hook into dependency resolution~~
